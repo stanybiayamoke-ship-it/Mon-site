@@ -496,3 +496,4 @@ html.js .reveal:not(.in) { opacity: 0; }
   html.js .reveal:not(.in) { opacity: 1; }
   .caret { animation: none; }
 }
+li:has([data-config="linkedin"]) {display:none;}

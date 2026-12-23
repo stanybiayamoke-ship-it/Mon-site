@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stanybiayamoke-ship-it.github.io/Mon-site/sitemap.xml

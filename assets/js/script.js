@@ -12,9 +12,9 @@
   const CONFIG = {
     email: 'stanybiayamoke@gmail.com',        // ex. 'prenom.nom@gmail.com'
     whatsapp: '243991956592',     // format international, chiffres uniquement : indicatif RDC 243 puis le numéro, ex. '243XXXXXXXXX'
-    github: '',       // ex. 'https://github.com/votre-utilisateur'
+    github: 'https://github.com/stanybiayamoke-ship-it',       // ex. 'https://github.com/votre-utilisateur'
     linkedin: '',     // ex. 'https://www.linkedin.com/in/votre-profil'
-    facebook: 'https://www.com/Stany Dev',     // ex. 'https://www.facebook.com/votre.profil'
+    facebook: 'https://www.facebook.com/Stany Dev',     // ex. 'https://www.facebook.com/votre.profil'
     formEndpoint: ''  // optionnel : URL Formspree (https://formspree.io/f/xxxxxxx). Vide = ouverture de l'application e-mail (mailto)
   };
 

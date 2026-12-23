@@ -14,7 +14,7 @@
     whatsapp: '243991956592',     // format international, chiffres uniquement : indicatif RDC 243 puis le numéro, ex. '243XXXXXXXXX'
     github: 'https://github.com/stanybiayamoke-ship-it',       // ex. 'https://github.com/votre-utilisateur'
     linkedin: '',     // ex. 'https://www.linkedin.com/in/votre-profil'
-    facebook: 'https://www.facebook.com/Stany Dev',     // ex. 'https://www.facebook.com/votre.profil'
+    facebook: 'https://www.facebook.com/profil.php?id=61590486815133',     // ex. 'https://www.facebook.com/votre.profil'
     formEndpoint: ''  // optionnel : URL Formspree (https://formspree.io/f/xxxxxxx). Vide = ouverture de l'application e-mail (mailto)
   };
 
